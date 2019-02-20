@@ -39,11 +39,10 @@ Articles
 
 Favorites
 | column name     |   data type   |    details                    | 
-| article_id      |   integer     |  not null                     |
+| id              |   integer     |  not null                     |
 | user_id         |   integer     |  not null                     |
 | feed_id         |   integer     |  not null                     |
 | source_id       |   integer     |  not null                     |
-| reads           |   integer     |  not null                     |
 | created_at      |  datatime     |  not null                     |        
 | updated_at      |  datatime     |  not null                     |
 
