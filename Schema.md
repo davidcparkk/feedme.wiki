@@ -1,4 +1,4 @@
-**{{{Users}}}**
+**{{{users}}}**
 |  column name    |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | username        |   string      |  not null, indexed            |
@@ -9,7 +9,7 @@
 * index on session-token, unique: true;
 
 
-`**Feed**`
+**{{{feed}}}**
 |  column name    |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | feed_name       |   string      |  not null                     |
