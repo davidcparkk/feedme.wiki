@@ -21,7 +21,10 @@
 |-------------	|-----------	|-----------------------	|
 | `id`        	| integer   	| not null, primary key 	|
 | `feed_title` 	| string    	| not null              	|
+| `user_id` 	| integer    	| not null, indexed, foreign key              	|
 
+* `user_id` references `users`
+* index on `user_id`
 
 
 ### `sources`
@@ -32,6 +35,7 @@
 | `source_title` 	| string    	| not null              	|
 | `feed_id`     	| integer   	| not null, indexed, foreign key|
 
+* `feed_id` references `feed`
 * index on `feed_id`
 
 ### `articles`
@@ -44,6 +48,8 @@
 | `source_id`     	| integer   	| not null, indexed, foreign key 	|
 | `reads`         	| integer   	| not null              	|
 
+* `feed_id` references `feed`
+* `source_id` references `sources`
 * index on `feed_id`
 * index on `source_id`
 
@@ -52,6 +58,13 @@
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | `id`        	| integer   	| not null, primary key 	|
-| `feed_id`   	| integer   	| not null, foreign key 	|
-| `source_id` 	| integer   	| not null, foreign key 	|
-| `user_id`   	| integer   	| not null, foreign key 	|
+| `feed_id`   	| integer   	| not null, indexed, foreign key 	|
+| `source_id` 	| integer   	| not null, indexed, foreign key 	|
+| `user_id`   	| integer   	| not null, indexed, foreign key 	|
+
+* `feed_id` references `feed`
+* `source_id` references `sources`
+* `user_id` references `users`
+* index on `feed_id`
+* index on `source_id`
+* index on `user_id`
