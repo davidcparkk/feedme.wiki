@@ -1,6 +1,7 @@
 ## Sample State
 
-
+```
+{
   entities: {
     users: {
       7: {
@@ -58,4 +59,5 @@
     login: ["Incorrect username/password combination"],
   },
   session: { currentUserId: 7 }
-
+}
+```
