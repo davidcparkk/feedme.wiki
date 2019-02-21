@@ -1,4 +1,4 @@
-Users
+`**Users**`
 |  column name    |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | username        |   string      |  not null, indexed            |
@@ -9,19 +9,20 @@ Users
 * index on session-token, unique: true;
 
 
-Feed
+`**Feed**`
 |  column name    |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | feed_name       |   string      |  not null                     |
 
 
-Sources
+`**Sources**`
 |  column name    |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | source_name     |   string      |  not null                     |
 | feed_id         |   integer     |  not null, foreign key        |
 
-Articles
+
+`**Articles**`
 | column name     |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | article_title   |   string      |  not null                     |
@@ -29,7 +30,8 @@ Articles
 | source_id       |   integer     |  not null, foreign key        |
 | reads           |   integer     |  not null                     |
 
-Favorites
+
+`**Favorites**`
 | column name     |   data type   |    details                    | 
 | id              |   integer     |  not null, primary key        |
 | user_id         |   integer     |  not null, foreign key        |
