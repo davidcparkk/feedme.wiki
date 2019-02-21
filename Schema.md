@@ -8,6 +8,11 @@
 * index on username, unique: true;
 * index on session-token, unique: true;
 
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 **{{{feed}}}**
 |  column name    |   data type   |    details                    | 
