@@ -17,29 +17,36 @@
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | `id`        	| integer   	| not null, primary key 	|
-| `feed_name` 	| string    	| not null              	|
-
-`**sources**`
-|  column name    |   data type   |    details                    | 
-| id              |   integer     |  not null, primary key        |
-| source_name     |   string      |  not null                     |
-| feed_id         |   integer     |  not null, foreign key        |
+| `feed_title` 	| string    	| not null              	|
 
 
-`**Articles**`
-| column name     |   data type   |    details                    | 
-| id              |   integer     |  not null, primary key        |
-| article_title   |   string      |  not null                     |
-| feed_id         |   integer     |  not null, foreign key        |
-| source_id       |   integer     |  not null, foreign key        |
-| reads           |   integer     |  not null                     |
+### `sources`
+
+| column name   	| data type 	| details               	|
+|---------------	|-----------	|-----------------------	|
+| `id`          	| integer   	| not null, primary key 	|
+| `source_title` 	| string    	| not null              	|
+| `feed_id`     	| integer   	| not null, foreign key 	|
 
 
-`**Favorites**`
-| column name     |   data type   |    details                    | 
-| id              |   integer     |  not null, primary key        |
-| user_id         |   integer     |  not null, foreign key        |
-| feed_id         |   integer     |  not null, foreign key        |
-| source_id       |   integer     |  not null, foreign key        |
+### `articles`
+
+| column name     	| data type 	| details               	|
+|-----------------	|-----------	|-----------------------	|
+| `id`            	| integer   	| not null, primary key 	|
+| `article_title` 	| string    	| not null              	|
+| `feed_id`       	| integer   	| not null, foreign key 	|
+| `source_id`     	| integer   	| not null, foreign key 	|
+| `reads`         	| integer   	| not null              	|
+
+
+### `favorites`
+
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| `id`        	| integer   	| not null, primary key 	|
+| `feed_id`   	| integer   	| not null, foreign key 	|
+| `source_id` 	| integer   	| not null, foreign key 	|
+| `user_id`   	| integer   	| not null, foreign key 	|
 
 
