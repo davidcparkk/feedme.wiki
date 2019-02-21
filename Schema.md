@@ -15,7 +15,7 @@
 
 
 
-### `feed`
+### `feeds`
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
@@ -35,7 +35,7 @@
 | `source_title` 	| string    	| not null              	|
 | `feed_id`     	| integer   	| not null, indexed, foreign key|
 
-* `feed_id` references `feed`
+* `feed_id` references `feeds`
 * index on `feed_id`
 
 ### `articles`
@@ -48,7 +48,7 @@
 | `source_id`     	| integer   	| not null, indexed, foreign key 	|
 | `reads`         	| integer   	| not null              	|
 
-* `feed_id` references `feed`
+* `feed_id` references `feeds`
 * `source_id` references `sources`
 * index on `feed_id`
 * index on `source_id`
@@ -62,7 +62,7 @@
 | `source_id` 	| integer   	| not null, indexed, foreign key 	|
 | `user_id`   	| integer   	| not null, indexed, foreign key 	|
 
-* `feed_id` references `feed`
+* `feed_id` references `feeds`
 * `source_id` references `sources`
 * `user_id` references `users`
 * index on `feed_id`
