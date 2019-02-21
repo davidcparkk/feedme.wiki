@@ -1,3 +1,5 @@
+## Database Schema
+
 ### `users`
 
 | column name       	| data type 	| details                   	|
@@ -12,12 +14,14 @@
 * index on session-token, unique: true;
 
 
+
 ### `feed`
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | `id`        	| integer   	| not null, primary key 	|
 | `feed_title` 	| string    	| not null              	|
+
 
 
 ### `sources`
@@ -27,6 +31,7 @@
 | `id`          	| integer   	| not null, primary key 	|
 | `source_title` 	| string    	| not null              	|
 | `feed_id`     	| integer   	| not null, foreign key 	|
+
 
 
 ### `articles`
@@ -40,6 +45,7 @@
 | `reads`         	| integer   	| not null              	|
 
 
+
 ### `favorites`
 
 | column name 	| data type 	| details               	|
@@ -48,5 +54,3 @@
 | `feed_id`   	| integer   	| not null, foreign key 	|
 | `source_id` 	| integer   	| not null, foreign key 	|
 | `user_id`   	| integer   	| not null, foreign key 	|
-
-
