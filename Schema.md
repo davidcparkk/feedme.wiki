@@ -40,8 +40,8 @@
 |-----------------	|-----------	|-----------------------	|
 | `id`            	| integer   	| not null, primary key 	|
 | `article_title` 	| string    	| not null              	|
-| `feed_id`       	| integer   	| not null, foreign key 	|
-| `source_id`     	| integer   	| not null, foreign key 	|
+| `feed_id`       	| integer   	| not null, indexed, foreign key 	|
+| `source_id`     	| integer   	| not null, indexed, foreign key 	|
 | `reads`         	| integer   	| not null              	|
 
 * index on `feed_id`
