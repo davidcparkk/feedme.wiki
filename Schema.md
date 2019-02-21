@@ -30,7 +30,7 @@
 |---------------	|-----------	|-----------------------	|
 | `id`          	| integer   	| not null, primary key 	|
 | `source_title` 	| string    	| not null              	|
-| `feed_id`     	| integer   	| not null, foreign key 	|
+| `feed_id`     	| integer   	| not null, indexed, foreign key|
 
 * index on `feed_id`
 
