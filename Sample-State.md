@@ -6,7 +6,7 @@
     users: {
       7: {
         id: 7,
-        username: "cristiano_ronaldo",
+        username: "ronaldo",
         feedIds: [1, 2],
         favoriteIds: [2],
       },
