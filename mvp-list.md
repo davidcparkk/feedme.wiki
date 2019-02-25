@@ -16,18 +16,18 @@ Logged in users can edit existing feed
 
 ## 4. Sources (03/04/2019, 2 day)
 
-Logged in users can view the 'Add Content' option to see available news sources and/or alerts based on chronological order
-Logged in users can add source to their feeds
+* Logged in users can view the 'Add Content' option to see available news sources and/or alerts based on chronological order
+* Logged in users can add source to their feeds
 
 ## 5. Articles (03/05/2019, 1 day)
 
-Users can view each article within the source in the same window, enabling a toggle between article and source
-User can visit the website/source of original article
+* Users can view each article within the source in the same window, enabling a toggle between article and source
+* User can visit the website/source of original article
 
 ## 6. Reads (03/6/2019, 1 day)
 
-Users will be defaulted to viewing Unread content first; once all is read, users have option to navigate through all articles within the source
-Users can filter their 'All' feed on and off based on read status
+* Users will be defaulted to viewing Unread content first; once all is read, users have option to navigate through all articles within the source
+* Users can filter their 'All' feed on and off based on read status
 
 ## 7. Search (03/08/2019, 2 day)
 
