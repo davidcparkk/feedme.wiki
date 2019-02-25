@@ -10,9 +10,9 @@ FeedMe, a Feedly clone, is a news and media application that allows users to agg
 
 ## 3. Feeds (02/28/2019, 2 days)
 
-Logged in users can create feed
-Users can view a list of all feeds' latest articles
-Logged in users can edit existing feed
+* Logged in users can create feed
+* Users can view a list of all feeds' latest articles
+* Logged in users can edit existing feed
 
 ## 4. Sources (03/04/2019, 2 day)
 
@@ -31,6 +31,6 @@ Logged in users can edit existing feed
 
 ## 7. Search (03/08/2019, 2 day)
 
-Utilize Google and Twitter API to create source options to be added in feeds
+* Utilize Google and Twitter API to create source options to be added in feeds
 
 ## 8. Production README (03/08/2019, 0.5 days)
