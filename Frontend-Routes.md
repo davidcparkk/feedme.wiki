@@ -27,7 +27,7 @@ The following routes, defined in App, will render component between NavBar and F
     * `FeedsForm`
 * `/feeds/:feedsId`
     * `FeedsShow`
-* `/feeds/:chirpId/edit`
+* `/feeds/:feedsId/edit`
     * `FeedsForm`
 * `/sources/:sourceId`
     * `SourceIndex`
