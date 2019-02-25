@@ -5,3 +5,4 @@ Welcome to the FeedMe FullStack wiki!
 * [Sample State](https://github.com/davidcparkk/FullStack/wiki/Sample-State)
 * [MVP List](https://github.com/davidcparkk/FullStack/wiki/mvp-list)
 * [Backend Routes](https://github.com/davidcparkk/FullStack/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/davidcparkk/FullStack/wiki/Frontend-Routes)
