@@ -4,9 +4,9 @@ FeedMe, a Feedly clone, is a news and media application that allows users to agg
 
 ## 2. New account creation, login, and guest/demo login (02/26/2019, 2 days)
 
-Users can sign up, sign in, log out
-Users can use a demo login to sample application
-Users can't use certain features without logging in (creating feeds and displaying favorite sources)
+* Users can sign up, sign in, log out
+* Users can use a demo login to sample application
+* Users can't use certain features without logging in (creating feeds and displaying favorite sources)
 
 ## 3. Feeds (02/28/2019, 2 days)
 
