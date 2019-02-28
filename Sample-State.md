@@ -6,13 +6,13 @@
     users: {
       7: {
         id: 7,
-        username: "ronaldo",
+        username: "b_davies",
         feedIds: [1, 2],
         favoriteIds: [2],
       },
       11: {
         id: 11,
-        username: "paulo_dybala",
+        username: "p_dybala",
         feedIds: [3, 4],
         favoriteIds: [3],
       }
