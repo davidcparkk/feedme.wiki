@@ -38,6 +38,17 @@
 * `feed_id` references `feeds`
 * index on `feed_id`
 
+### `feed_sources`
+
+| column name   	| data type 	| details               	|
+|---------------	|-----------	|-----------------------	|
+| `id`          	| integer   	| not null, primary key 	|
+| `source_id` 	| string    	| not null              	|
+| `feed_id`     	| integer   	| not null, indexed, foreign key|
+
+* `feed_id` references `feeds`
+* `source_id` references `sources`
+
 ### `articles`
 
 | column name     	| data type 	| details               	|
