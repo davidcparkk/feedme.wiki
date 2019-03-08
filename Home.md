@@ -1,6 +1,6 @@
 Welcome to the FeedMe FullStack wiki!
 
-Heroku: https://feed-me-fsp.herokuapp.com/#/
+Heroku: https://feedme-fsp.herokuapp.com/#/
 
 # FeedMe Design Documents
 * [Schema](https://github.com/davidcparkk/FullStack/wiki/Schema)
